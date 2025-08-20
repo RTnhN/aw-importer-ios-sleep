@@ -1,0 +1,13 @@
+[project]
+name = "aw-importer-ios-sleep"
+version = "0.1.0"
+description = "This is a importer that will import your sleep data from an iOS device into an AW database."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aw-client>=0.5.15",
+    "watchdog>=6.0.0",
+]
+
+[project.scripts]
+aw-importer-ios-sleep = "aw_importer_ios_sleep:main"
